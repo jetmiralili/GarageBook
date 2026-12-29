@@ -22,6 +22,3 @@ Run the tests with `dotnet run --project tests/GarageBook.Tests`.
 - [Code explanation](docs/CodeExplanation.md)
 - [Task division](docs/TaskDivision.md)
 
-## AI help
-
-The first version of this code and its documents was made with AI help.
